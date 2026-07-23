@@ -1,0 +1,25 @@
+# Секреты и окружение
+.env
+
+# Состояние синхронизации
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Логи
+*.log
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
